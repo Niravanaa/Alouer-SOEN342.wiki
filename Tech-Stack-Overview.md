@@ -1,4 +1,4 @@
-## Tech Stack Overview
+## Brief Summary
 
 This document provides an overview of the technologies used in our web application. Our stack is primarily based on SvelteKit with TypeScript, utilizing various tools for development, styling, and authentication.
 
