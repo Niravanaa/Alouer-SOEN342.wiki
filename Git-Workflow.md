@@ -28,6 +28,8 @@ The following commands are run every time a pull request is created or when an a
 2. Branch names must be formatted as such: `<type>/<description>`
 3. Pull Request names must be formatted as such: `<type>([optional scope]): <summary of commmits>`
 
+For more information, refer to [Angular Commit Conventions](<https://www.conventionalcommits.org/en/v1.0.0-beta.4/>).
+
 ### Preview Deployments
 Every time a pull request is created from a feature branch, a preview of the branch is deployed to Vercel. If the deployment is successful, a comment including the link to the deployment will be included in a comment on the pull request. You can use this deployment to test the application before merging.
 
