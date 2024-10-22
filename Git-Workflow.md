@@ -18,10 +18,6 @@ There are also short lived **feature branches** that are used as isolated enviro
 
 ## Github Actions
 Github actions are workflows that are run automatically whenever an event occurs. We use them in this project to validate code and automatically deploy the application to various environments.
-### Linting and Testing
-The following commands are run every time a pull request is created or when an application is deployed to an environment:
-- `npm test`
-- `npm run lint`
 
 ## Naming Conventions
 1. Commit names must be formatted as such: `<type>([optional scope]): <description>`
@@ -30,27 +26,6 @@ The following commands are run every time a pull request is created or when an a
 
 For more information, refer to [Commit Conventions](<https://www.conventionalcommits.org/en/v1.0.0-beta.4/>).
 
-### Preview Deployments
-Every time a pull request is created from a feature branch, a preview of the branch is deployed to Vercel. If the deployment is successful, a comment including the link to the deployment will be included in a comment on the pull request. You can use this deployment to test the application before merging.
-
-### Other Deployments
-Whenever changes are pushed to either **develop** or **main**, an action is triggered to redeploy the applications.
-
 ## Other Tools and Conventions
-### Pre-commit
-Before any staged changes can be committed, a pre-commit script will be run using husky to ensure that the changed adhere to the codebases standards. This script will run the following npm commands that you can find in `package.json`:
-- `npm test`
-- `npm run lint` 
-
-If any of these commands error out, the commit won't go through.
-
 ### Writing Commit Messages
 This projects follows the standard set by [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) for each commit message. Although there are no checks forcing you to adhere to the convention, it's strongly suggested that you do.
-
-There's also an npm tool called [comitizen](https://github.com/commitizen/cz-cli) that you can use to help you when creating a commit message. It includes an interactive command line graphic that let's you choose the structure of your commit message. 
-
-You can use it with the following command:
-
-```bash
-npx cz
-```
